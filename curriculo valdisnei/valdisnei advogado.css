@@ -1,0 +1,80 @@
+body {
+    background-color: white;
+    background-repeat: no-repeat;     
+    background-size: cover;           
+}
+h1 {
+    color: gray;
+    text-shadow: 3px 3px 3px white;
+    border: 3px 3px 3px black;
+    text-align: center;
+    padding-top: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+} 
+a {
+    text-decoration: none;
+}
+.container {
+    background-color: white;
+    width: 900px;
+    height: 1980px;
+    margin: 0 auto;
+    box-shadow: 5px 5px 30px black ;
+    
+}
+
+p {
+    text-align: center;
+}
+
+img {
+    width: 310px !important;
+    height: 370px;
+    margin: 0 auto;
+    align-items: center;
+    padding-inline: 100px;
+}
+
+h4  {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    padding-inline: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h2 {
+    text-align: right;
+    color: gray;
+    text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#advogado{
+    text-align: center;
+    color: gray;
+    padding-left: 80px;
+}
+.perfil {
+  display: flex;
+  align-items: flex-start; 
+  gap: 20px;               
+}
+
+.perfil img {
+  width: 180px;
+  border-radius: 6px;
+}
+
+.info {
+  font-family: Arial, sans-serif;
+}
+p {
+    padding-right: 60px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h3  {
+    text-align: justify;
+    padding-inline: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
